@@ -8012,11 +8012,15 @@
 </li>
 <li>Add a second variable named <code>NameplateComponent</code>, of type <strong>BP Nameplate Component</strong>, <strong>Object Reference</strong>.</li>
 </ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Keep <code>BP_VoiceChatComponent</code> open. The next three sections all happen inside it, not in the character. You open the character only at the end, in <strong>Add the component to the character</strong>. This is why the graphs start from <strong>Get Owner</strong>: inside a component, <strong>Get Owner</strong> returns the character that carries it.</p>
+</div>
 <hr />
 <h2 id="open-the-microphone-of-the-local-player">Open the microphone of the local player<a class="headerlink" href="#open-the-microphone-of-the-local-player" title="Permanent link">&para;</a></h2>
 <p>Only the player who talks turns their microphone on. EPVC then sends their voice to the other players.</p>
 <ol>
-<li>In <strong>My Blueprint</strong>, add a function named <code>TryOpenMic</code>.</li>
+<li>In <code>BP_VoiceChatComponent</code>, in <strong>My Blueprint</strong>, add a function named <code>TryOpenMic</code>.</li>
 <li>
 <p>Build its graph: <strong>Get Owner</strong>, <strong>Cast To Pawn</strong>, <strong>Is Locally Controlled</strong>, a <strong>Branch</strong>, and <strong>Set Active Voice</strong> with <code>Active</code> ticked.</p>
 <p><img alt="The TryOpenMic function, from Get Owner to Set Active Voice." src="../img/add_proximity_voice_chat/06-try-open-mic.png" width="1904" /></p>
@@ -8027,7 +8031,7 @@
 </ol>
 <hr />
 <h2 id="connect-it-all-at-begin-play">Connect it all at Begin Play<a class="headerlink" href="#connect-it-all-at-begin-play" title="Permanent link">&para;</a></h2>
-<p>Open the <strong>Event Graph</strong> and start from <strong>Event Begin Play</strong>.</p>
+<p>Open the <strong>Event Graph</strong> of <code>BP_VoiceChatComponent</code> and start from <strong>Event Begin Play</strong>.</p>
 <ol>
 <li>Get the owner with <strong>Get Owner</strong>. Pass it to <strong>Get Component by Class</strong>, with <code>Component Class</code> set to <strong>BP Face Component</strong>.</li>
 <li>Set <code>FaceComponent</code> with the result.</li>
@@ -8056,7 +8060,7 @@
 <p>The second call to <strong>Try Open Mic</strong> is for the host. On a listen server, the host's pawn starts before its controller takes it, so it is not locally controlled at Begin Play. <strong>Receive Restarted</strong> fires after that, on the server and on the player's own machine.</p>
 <hr />
 <h2 id="fill-the-four-custom-events">Fill the four custom events<a class="headerlink" href="#fill-the-four-custom-events" title="Permanent link">&para;</a></h2>
-<p>The assign nodes created four custom events. Fill them as follows.</p>
+<p>The assign nodes created four custom events in the Event Graph of <code>BP_VoiceChatComponent</code>. Fill them as follows.</p>
 <ol>
 <li><code>OnVoiceActivity_Event</code> runs on every machine, for the player who talks. Add a <strong>Sequence</strong>.</li>
 <li>From <strong>Then 0</strong>, check <code>FaceComponent</code> with <strong>Is Valid</strong>, then call <strong>Set Mouth Openness</strong> with <code>Volume</code>.</li>
@@ -8084,7 +8088,7 @@
 <h2 id="add-the-component-to-the-character">Add the component to the character<a class="headerlink" href="#add-the-component-to-the-character" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Open <code>Content/MPFriendslop/Blueprints/PlayerCharacter/BP_FriendslopCharacter</code>.</li>
-<li>In <strong>Components</strong>, click <strong>Add</strong> and pick <code>BP_VoiceChatComponent</code>. Keep its name.</li>
+<li>In <strong>Components</strong>, click <strong>Add</strong> and pick <code>BP_VoiceChatComponent</code>, not the plain <strong>Proximity Voice Chat</strong> component. Keep its name.</li>
 <li>Click <strong>Compile</strong>, then <strong>Save</strong>.</li>
 </ol>
 <p>On your own character, add the same component. It finds the face, the nameplate and the death component by their class, and skips any that your pawn does not have.</p>

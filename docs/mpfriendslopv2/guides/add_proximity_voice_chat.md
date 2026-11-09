@@ -81,13 +81,16 @@ The voice component is a child of the EPVC component. It adds the links to the f
 5. In **My Blueprint**, add a variable named `FaceComponent`. Set its type to **BP Face Component**, **Object Reference**.
 6. Add a second variable named `NameplateComponent`, of type **BP Nameplate Component**, **Object Reference**.
 
+!!! note
+    Keep `BP_VoiceChatComponent` open. The next three sections all happen inside it, not in the character. You open the character only at the end, in **Add the component to the character**. This is why the graphs start from **Get Owner**: inside a component, **Get Owner** returns the character that carries it.
+
 ---
 
 ## Open the microphone of the local player
 
 Only the player who talks turns their microphone on. EPVC then sends their voice to the other players.
 
-1. In **My Blueprint**, add a function named `TryOpenMic`.
+1. In `BP_VoiceChatComponent`, in **My Blueprint**, add a function named `TryOpenMic`.
 2. Build its graph: **Get Owner**, **Cast To Pawn**, **Is Locally Controlled**, a **Branch**, and **Set Active Voice** with `Active` ticked.
 
     ![The TryOpenMic function, from Get Owner to Set Active Voice.](img/add_proximity_voice_chat/06-try-open-mic.png){ width="1904" }
@@ -98,7 +101,7 @@ Only the player who talks turns their microphone on. EPVC then sends their voice
 
 ## Connect it all at Begin Play
 
-Open the **Event Graph** and start from **Event Begin Play**.
+Open the **Event Graph** of `BP_VoiceChatComponent` and start from **Event Begin Play**.
 
 1. Get the owner with **Get Owner**. Pass it to **Get Component by Class**, with `Component Class` set to **BP Face Component**.
 2. Set `FaceComponent` with the result.
@@ -125,7 +128,7 @@ The second call to **Try Open Mic** is for the host. On a listen server, the hos
 
 ## Fill the four custom events
 
-The assign nodes created four custom events. Fill them as follows.
+The assign nodes created four custom events in the Event Graph of `BP_VoiceChatComponent`. Fill them as follows.
 
 1. `OnVoiceActivity_Event` runs on every machine, for the player who talks. Add a **Sequence**.
 2. From **Then 0**, check `FaceComponent` with **Is Valid**, then call **Set Mouth Openness** with `Volume`.
@@ -151,7 +154,7 @@ EPVC sends a volume of `0` when a player stops talking, so the mouth closes and 
 ## Add the component to the character
 
 1. Open `Content/MPFriendslop/Blueprints/PlayerCharacter/BP_FriendslopCharacter`.
-2. In **Components**, click **Add** and pick `BP_VoiceChatComponent`. Keep its name.
+2. In **Components**, click **Add** and pick `BP_VoiceChatComponent`, not the plain **Proximity Voice Chat** component. Keep its name.
 3. Click **Compile**, then **Save**.
 
 On your own character, add the same component. It finds the face, the nameplate and the death component by their class, and skips any that your pawn does not have.

@@ -6,7 +6,7 @@ MPSurvival hosts, finds and joins games with the engine session nodes in `BP_Sur
 
 ## Before you start
 
-- MPSurvival in Unreal Engine 5.5, with the main menu map `MAP_MainMenu`.
+- MPSurvival in Unreal Engine 5.5 or 5.9, with the main menu map `MAP_MainMenu`.
 - The Steam client, installed, running and logged in.
 - To test a join: a second PC with a second Steam account. A Steam account cannot join its own game.
 

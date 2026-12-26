@@ -6,7 +6,7 @@ Everything the template owns lives in one folder: `Content/GrandOpening`. Nothin
 
 ## What you need
 
-- **Unreal Engine 5.8**. `GrandOpening.uproject` is bound to that version.
+- **Unreal Engine 5.8 or 5.9**. Fab gives you one project per engine version, and its `GrandOpening.uproject` is bound to that version.
 - Nothing else. No marketplace plugin, and no paid content.
 
 The only engine plugin the template leans on is **Cable Component**, which draws the coiled cord between a checkout and its barcode scanner. It ships enabled with the engine, so there is nothing to turn on.

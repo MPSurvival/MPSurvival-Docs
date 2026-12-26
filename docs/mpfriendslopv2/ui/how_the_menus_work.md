@@ -33,7 +33,7 @@ Pages talk to the router through `BPI_MenuNavigation`:
 
 `L_MainMenu` holds a `BP_MainMenu` actor. It puts its camera in view and creates `Menu Widget Class` (`WBP_MenuRoot`). Move the actor to frame your shot.
 
-The home page, `WBP_MainMenuPage`, has five entries: `HOST RUN`, `SOLO RUN`, `CUSTOMIZE`, `SETTINGS` and `QUIT`. Each screen it opens is a class you can swap in its Details:
+The home page, `WBP_MainMenuPage`, has six entries: `HOST RUN`, `SOLO RUN`, `CUSTOMIZE`, `ITEM SHOP`, `SETTINGS` and `QUIT`. Each screen it opens is a class you can swap in its Details:
 
 | Field | What it does | Shipped default |
 |---|---|---|
@@ -41,6 +41,7 @@ The home page, `WBP_MainMenuPage`, has five entries: `HOST RUN`, `SOLO RUN`, `CU
 | `Solo Page Class` | The page `SOLO RUN` opens: the level cards and `START THE RUN` | `WBP_SoloPage` |
 | `Session Page Class` | The page `HOST RUN` opens | `WBP_SessionPage` |
 | `Customization Page Class` | The page `CUSTOMIZE` opens | `WBP_Customization` |
+| `Item Shop Page Class` | The page `ITEM SHOP` opens. See [The item shop and starting items](../items/the_item_shop.md) | `WBP_ItemShopPage` |
 | `Settings Page Class` | The page `SETTINGS` opens | `WBP_SettingsPage` |
 | `Extra Entries` | Lines of your own, shown above `QUIT` in this order. Each one is a `Label` and the `Page Class` it opens | empty |
 | `Entry Class` | The widget each extra line is made from | `WBP_MenuEntry` |

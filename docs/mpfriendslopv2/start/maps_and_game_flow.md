@@ -35,7 +35,7 @@ The project settings (**Project Settings**, then **Maps & Modes**) are already s
 
 ## From Play to the end of a run
 
-1. The game opens on `L_MainMenu`. The main menu shows `HOST RUN`, `SOLO RUN`, `CUSTOMIZE`, `SETTINGS` and `QUIT`.
+1. The game opens on `L_MainMenu`. The main menu shows `HOST RUN`, `SOLO RUN`, `CUSTOMIZE`, `ITEM SHOP`, `SETTINGS` and `QUIT`.
 2. `SOLO RUN` opens the solo page. The player picks a level card and clicks `START THE RUN`, and the level opens, alone. Nobody can join a solo run.
 3. `HOST RUN` opens the session page. The host picks the options and clicks `OPEN LOBBY`. `L_MainMenu` reloads as a listen server, and that is the lobby. Other players find it in the browser and join it.
 4. The host picks a level card and clicks `START THE RUN`. Every player travels to that level together.

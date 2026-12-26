@@ -235,6 +235,7 @@ nav:
           - Add an inventory item: mpfriendslopv2/items/add_an_item.md
           - Make a held item, its hold pose and hand IK: mpfriendslopv2/items/make_a_held_item.md
           - Add an item to the shop: mpfriendslopv2/items/the_shop.md
+          - The item shop and starting items: mpfriendslopv2/items/the_item_shop.md
       - Weapons and melee:
           - How weapons work: mpfriendslopv2/weapons/how_weapons_work.md
           - Add a new gun: mpfriendslopv2/weapons/add_a_new_gun.md

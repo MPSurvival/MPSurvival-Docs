@@ -6,7 +6,7 @@ Everything the template owns lives in one folder: `Content/TheLastTemplate`.
 
 ## What you need
 
-- **Unreal Engine 5.8**. `TheLastTemplate.uproject` is bound to that version.
+- **Unreal Engine 5.8 or 5.9**. Fab gives you one project per engine version, and its `TheLastTemplate.uproject` is bound to that version.
 - Nothing else. Every plugin the template uses ships with the engine.
 
 ---

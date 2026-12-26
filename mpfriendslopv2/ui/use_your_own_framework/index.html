@@ -6374,6 +6374,8 @@
       
         
       
+        
+      
     
     
     
@@ -6495,6 +6497,29 @@
   
   <span class="md-ellipsis">
     Add an item to the shop
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../items/the_item_shop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    The item shop and starting items
     
   </span>
   
@@ -7876,7 +7901,7 @@
 <tr>
 <td>Game Instance</td>
 <td><code>BPI_Session</code>, <code>BPI_GameSettings</code>, <code>BPI_PlayerProfile</code></td>
-<td>The <code>Settings\|Session</code>, <code>Settings\|Profile</code>, <code>Settings\|Cosmetics</code> and <code>Settings\|Audio</code> fields of <code>BP_FriendslopGameInstance</code>, and its <code>NotifySettingsListeners</code>, called at the end of <code>SetGameSettings</code></td>
+<td>The <code>Settings\|Session</code>, <code>Settings\|Profile</code>, <code>Settings\|Cosmetics</code>, <code>Settings\|StartingItem</code> and <code>Settings\|Audio</code> fields of <code>BP_FriendslopGameInstance</code>, and its <code>NotifySettingsListeners</code>, called at the end of <code>SetGameSettings</code></td>
 <td>None. It is local to each machine</td>
 </tr>
 <tr>
@@ -7894,13 +7919,13 @@
 <tr>
 <td>Player State</td>
 <td><code>BPI_LobbyMember</code>, <code>BPI_PlayerColor</code>, <code>BPI_PlayerLifeState</code>, <code>BPI_ArenaScore</code>, and <code>RequestRestart</code> of <code>BPI_RunControl</code></td>
-<td><code>BP_PlayerColorComponent</code> and <code>BP_CosmeticComponent</code></td>
+<td><code>BP_PlayerColorComponent</code>, <code>BP_CosmeticComponent</code> and <code>BP_StartingItemComponent</code></td>
 <td>The lobby status, whether the player is down, whether the player is out, the player's kills in the arena</td>
 </tr>
 <tr>
 <td>Game Mode of the run</td>
 <td><code>RestartRun</code>, <code>NotifyPlayerDownChanged</code>, <code>NotifyPlayerEvacuated</code> and <code>NotifyArenaFinished</code> of <code>BPI_RunControl</code></td>
-<td>Set the quota with <code>SetQuota</code> and start the run with <code>BeginRun</code> on the Game State. Wait until the level is ready and every player has arrived, as <code>TryStartRun</code> does. When the crew is down, start the arena as <code>TryStartArena</code> does</td>
+<td>Set the quota with <code>SetQuota</code> and start the run with <code>BeginRun</code> on the Game State. Wait until the level is ready and every player has arrived, as <code>TryStartRun</code> does. Once the run has started, call <code>TrySpawnStartingItem</code> on each player's <code>BP_StartingItemComponent</code>, as <code>GiveStartingItems</code> does. When the crew is down, start the arena as <code>TryStartArena</code> does</td>
 <td>None. It exists on the server only</td>
 </tr>
 <tr>

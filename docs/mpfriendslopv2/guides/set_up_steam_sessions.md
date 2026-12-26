@@ -6,7 +6,7 @@ The guide uses Advanced Sessions and Advanced Steam Sessions, two free plugins b
 
 ## Before you start
 
-- MPFriendslopV2 in Unreal Engine 5.8.
+- MPFriendslopV2 in Unreal Engine 5.8 or 5.9.
 - The Steam client, installed, running and logged in.
 - To test a join: a second PC with a second Steam account.
 
@@ -15,7 +15,7 @@ The guide uses Advanced Sessions and Advanced Steam Sessions, two free plugins b
 ## Download the plugins
 
 1. Open [vreue4.com/advanced-sessions-binaries](https://vreue4.com/advanced-sessions-binaries).
-2. Download `AdvancedSessionsPlugin-5.8.2`. It is a zip file on Google Drive.
+2. Download the file for your engine version: `AdvancedSessionsPlugin-5.9` for Unreal Engine 5.9, `AdvancedSessionsPlugin-5.8.4` for Unreal Engine 5.8. It is a zip file on Google Drive.
 3. Unzip it. Inside `AdvancedSessionsPlugin`, you find a folder named `AdvancedSessions`.
 4. Close the editor.
 5. Next to `MPFriendslopV2.uproject`, create a folder named `Plugins`.
@@ -32,7 +32,7 @@ MPFriendslopV2/
             AdvancedSteamSessions/
 ```
 
-The `ExampleBlueprints` folder of the zip is not needed. The plugins come already built for Unreal Engine 5.8, so the editor opens without compiling anything.
+The `ExampleBlueprints` folder of the zip is not needed. The plugins come already built for the engine version in the name of the zip, so the editor opens without compiling anything.
 
 ---
 

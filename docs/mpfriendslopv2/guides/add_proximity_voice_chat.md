@@ -2,13 +2,13 @@
 
 After this guide, players hear each other by distance, the mouth of the player who talks moves, and a microphone shows above their name. A dead player is muted until a revive bay brings them back.
 
-The guide uses Easy Proximity Voice Chat (EPVC) 1.2, a separate plugin on Fab. MPFriendslopV2 does not include it, but it already has the hooks that EPVC needs: `Set Mouth Openness` on `BP_FaceComponent` and `Set Speaking` on `BP_NameplateComponent`.
+The guide uses Easy Proximity Voice Chat (EPVC) 1.2 or later, a separate plugin on Fab. MPFriendslopV2 does not include it, but it already has the hooks that EPVC needs: `Set Mouth Openness` on `BP_FaceComponent` and `Set Speaking` on `BP_NameplateComponent`.
 
 ## Before you start
 
-- EPVC 1.2 for Unreal Engine 5.8, installed from Fab with **Install to Engine**.
+- MPFriendslopV2 open in Unreal Engine 5.8 or 5.9.
+- EPVC 1.2 or later for the same engine version, installed from Fab with **Install to Engine**. Unreal Engine 5.9 needs EPVC 1.3.
 - A microphone.
-- MPFriendslopV2 open in Unreal Engine 5.8.
 
 ---
 
@@ -195,7 +195,7 @@ The template keeps every key in the player controller, and the components read n
 
 | What you see | What to check |
 |---|---|
-| **Easy Proximity Voice Chat** is not in the Plugins window | EPVC is not installed for Unreal Engine 5.8. Install it from Fab with **Install to Engine**. |
+| **Easy Proximity Voice Chat** is not in the Plugins window | EPVC is not installed for the engine version you use. Install it from Fab with **Install to Engine**, and pick that version. |
 | The Output Log has no `Voice capture started` line | `[Voice]` and `bEnabled=true` are not in `Config/DefaultEngine.ini`, or the editor was not restarted after you added them. |
 | The capture starts, but the other player hears nothing | Walk closer: past 23 m, `ATT_Voice` makes the voice silent. Also check that the Windows privacy settings allow the microphone. |
 

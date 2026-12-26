@@ -6,7 +6,7 @@ A card is a level Data Asset in the `Levels` list of `BP_FriendslopGameInstance`
 
 ## Before you start
 
-- MPFriendslopV2 open in Unreal Engine 5.8.
+- MPFriendslopV2 open in Unreal Engine 5.8 or 5.9.
 
 ---
 

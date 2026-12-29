@@ -69,6 +69,18 @@ A first person co-op extraction horror template. Loot a dark map with your crew,
 
 </div>
 
+<div class="ds-entry" markdown>
+
+[![MPHorror](assets/products/mphorror.jpg)](mphorror/index.md)
+
+<p class="ds-kind">Template</p>
+
+### [MPHorror](mphorror/index.md)
+
+A third person survival horror template, alone or up to four players. A stalker with a flamethrower hunts the whole team, items take their real size in a grid inventory, and ammo is something you find or craft. Guns and a fire axe, infected that hear you, doors, keys and puzzles, safe rooms, a map, down and revive, saves, and sessions with a lobby. 100% Blueprint on a listen server, and almost every change is a Data Asset instead of a graph.
+
+</div>
+
 </div>
 
 <!-- Add new assets here as they are released. Duplicate one ds-entry block above and point it to the new asset's index page. -->

@@ -272,6 +272,28 @@ nav:
           - Add proximity voice chat with Easy Proximity Voice Chat: mpfriendslopv2/guides/add_proximity_voice_chat.md
           - Set up Steam sessions with Advanced Steam Sessions: mpfriendslopv2/guides/set_up_steam_sessions.md
 
+  - MPHorror:
+      - Overview: mphorror/index.md
+      - Getting started:
+          - Quick start: mphorror/quick_start.md
+          - Find your way: mphorror/find_your_way.md
+      - Items and weapons:
+          - Add an item: mphorror/add_an_item.md
+          - Add a combine recipe: mphorror/add_a_combine_recipe.md
+          - Add a weapon: mphorror/add_a_weapon.md
+      - Enemies:
+          - Add an enemy: mphorror/add_an_enemy.md
+          - Make your own stalker: mphorror/make_your_own_stalker.md
+          - Set up an ambush: mphorror/set_up_an_ambush.md
+      - The level:
+          - Doors, keys and puzzles: mphorror/doors_keys_and_puzzles.md
+          - Rebuild the demo map: mphorror/rebuild_the_demo_map.md
+      - Your character:
+          - Use your own character: mphorror/use_your_own_character.md
+      - Multiplayer:
+          - Write your own system for multiplayer: mphorror/multiplayer_rules.md
+          - Play over Steam: mphorror/play_over_steam.md
+
 markdown_extensions:
   - toc:
       permalink: true
